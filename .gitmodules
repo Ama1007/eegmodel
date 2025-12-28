@@ -1,0 +1,3 @@
+[submodule "eeg-signal-model-"]
+	path = eeg-signal-model-
+	url = https://github.com/Adil-baby/eeg-signal-model-.git
